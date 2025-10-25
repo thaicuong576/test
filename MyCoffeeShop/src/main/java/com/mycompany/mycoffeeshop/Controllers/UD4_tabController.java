@@ -211,12 +211,12 @@ public class UD4_tabController implements Initializable {
                     Label label = (Label) card.getChildren().get(0);
                     if (label.getText().equals(tableNumber)) {
                         // Bàn được chọn: màu cam (chưa xác nhận)
-                        card.setStyle("-fx-border-color: #ff9800; -fx-border-width: 3; -fx-border-radius: 8; " +
-                                    "-fx-background-color: #fff3cd; -fx-background-radius: 8; -fx-padding: 10;");
+                        card.getStyleClass().clear();
+                        card.getStyleClass().addAll("table-card", "table-card-occupied");
                     } else {
                         // Bàn khác: màu xanh lá (available)
-                        card.setStyle("-fx-border-color: #28a745; -fx-border-width: 2; -fx-border-radius: 8; " +
-                                    "-fx-background-color: #d4edda; -fx-background-radius: 8; -fx-padding: 10;");
+                        card.getStyleClass().clear();
+                        card.getStyleClass().addAll("table-card", "table-card-available");
                     }
                 }
             }
