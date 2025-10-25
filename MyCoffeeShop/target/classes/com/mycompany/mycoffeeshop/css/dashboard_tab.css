@@ -1,7 +1,61 @@
-/*
- * Empty Stylesheet file.
- */
+/* Dashboard Tab - Clean & Modern */
 
 .mainFxmlClass {
+    -fx-background-color: #F6F7F4;
+}
 
+/* KPI Cards */
+.kpi-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 24px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 16, 0, 0, 4);
+}
+
+.kpi-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 20, 0, 0, 6);
+}
+
+.kpi-label {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 12px;
+    -fx-font-weight: 500;
+}
+
+.kpi-value {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 32px;
+    -fx-font-weight: 700;
+}
+
+/* Quick Actions */
+.action-button {
+    -fx-background-color: #F7C04A;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.action-button:hover {
+    -fx-background-color: #E5AD3A;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #2A8C6E;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #F6F7F4;
 }

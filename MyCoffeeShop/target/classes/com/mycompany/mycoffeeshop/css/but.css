@@ -1,49 +1,134 @@
+/* Button Styles - Consistent Design System */
+
 .button1 {
-    -fx-font-size: 12px;
-    -fx-border-color: #769293;
-    -fx-background-color:  #769293 ;
-    -fx-padding: 12px 45px ;
-    -fx-font-weight: bold;
-    letter-spacing:1px ;
-    text-transform: uppercase;
-    transition: transform 80ms ease-in;}
-.button1:focused{ outline: none; }
-.button1.ghost{-fx-background-color: transparent;
-    -fx-border-color: #FFFFFF }
+    -fx-font-size: 14px;
+    -fx-border-color: #2A8C6E;
+    -fx-background-color: #2A8C6E;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px 32px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #FFFFFF;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+.button1:focused {
+    outline: none;
+    -fx-border-color: #22744F;
+    -fx-border-width: 2px;
+}
+
+.button1:hover {
+    -fx-background-color: #22744F;
+}
+
+.button1.ghost {
+    -fx-background-color: transparent;
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 1.5px;
+    -fx-text-fill: #2A8C6E;
+}
+
+.button1.ghost:hover {
+    -fx-background-color: #F6F7F4;
+}
+
 .root {
-    -fx-background-color:
-            #dfa290;
+    -fx-background-color: #F6F7F4;
 }
+
 .label-logo {
-    -fx-font-weight: bold;
-    letter-spacing:5px;
-    -fx-font-size: 30px;
-    -fx-text-fill: #f8d749 ;
-    -fx-background-radius: 40px;
-    -fx-background-color: #BC244a;
+    -fx-font-weight: 700;
+    -fx-font-size: 32px;
+    -fx-text-fill: #F7C04A;
+    -fx-background-radius: 20px;
+    -fx-background-color: #2A8C6E;
+    -fx-padding: 12px 24px;
 }
-.Vbox{
-    -fx-text-fill: #fff000;
+
+.Vbox {
+    -fx-text-fill: #1F2937;
 }
-/* style.css */
 
-/* style.css */
-
+/* Tab Styles */
 .selected-tab {
-    -fx-background-color: #4CAF50; /* Màu nền khi chọn */
-    -fx-text-fill: white; /* Màu chữ khi chọn */
+    -fx-background-color: #2A8C6E;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-padding: 12px 24px;
 }
 
 .unselected-tab {
-    -fx-background-color: #f1f1f1; /* Màu nền khi không chọn */
-    -fx-text-fill: black; /* Màu chữ khi không chọn */
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-weight: 500;
+    -fx-padding: 12px 24px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
 }
 
 .selected-tab:hover {
-    -fx-background-color: #45a049; /* Màu nền khi di chuột vào khi chọn */
+    -fx-background-color: #22744F;
 }
 
 .unselected-tab:hover {
-    -fx-background-color: #ddd; /* Màu nền khi di chuột vào khi không chọn */
+    -fx-background-color: #F6F7F4;
 }
 
+/* Primary CTA Button */
+.primary-cta {
+    -fx-background-color: #F7C04A;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-padding: 14px 32px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+.primary-cta:hover {
+    -fx-background-color: #E5AD3A;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 12, 0, 0, 4);
+}
+
+.primary-cta:pressed {
+    -fx-background-color: #D49A2A;
+}
+
+/* Secondary Button */
+.secondary-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #2A8C6E;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12px 28px;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #F6F7F4;
+}
+
+/* Danger Button */
+.danger-btn {
+    -fx-background-color: #EF4444;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-padding: 12px 28px;
+    -fx-cursor: hand;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #DC2626;
+}

@@ -1,7 +1,85 @@
-/*
- * Empty Stylesheet file.
- */
+/* POS Tab - Efficient & Modern */
 
 .mainFxmlClass {
+    -fx-background-color: #F6F7F4;
+}
 
+/* Category Rail */
+.category-button {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-padding: 12px 20px;
+    -fx-cursor: hand;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+}
+
+.category-button:hover {
+    -fx-background-color: #F6F7F4;
+    -fx-border-color: #2A8C6E;
+}
+
+.category-button:selected {
+    -fx-background-color: #2A8C6E;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #2A8C6E;
+}
+
+/* Menu Item Cards */
+.menu-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 12, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.menu-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 16, 0, 0, 4);
+}
+
+.menu-item-name {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
+}
+
+.menu-item-price {
+    -fx-text-fill: #2A8C6E;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+}
+
+/* Cart Panel */
+.cart-panel {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 16, 0, 0, 4);
+}
+
+.cart-total {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
+}
+
+/* Proceed Button */
+.proceed-button {
+    -fx-background-color: #F7C04A;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-padding: 16px 32px;
+    -fx-cursor: hand;
+}
+
+.proceed-button:hover {
+    -fx-background-color: #E5AD3A;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 12, 0, 0, 4);
 }

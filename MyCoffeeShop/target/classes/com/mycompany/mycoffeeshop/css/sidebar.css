@@ -1,49 +1,58 @@
-.side-bar-btn{
-    -fx-background-color: #000000;
-    -fx-text-fill: #fff;
-    -fx-font-weight: bold;
+/* Sidebar Navigation - Modern & Clean */
 
+.side-bar-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 16px;
+    -fx-cursor: hand;
 }
-.label-side-bar{
-    -fx-text-fill: #fff;
-    -fx-font-weight: bold;
-    -fx-font-size: 18;
 
+.label-side-bar {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-font-size: 15px;
 }
-.icon-side-bar{
-    -fx-fill: #fff;
-    -fx-font-weight: bold;
 
+.icon-side-bar {
+    -fx-fill: #FFFFFF;
+    -fx-font-weight: 600;
 }
-.side-bar-btn:hover{
-    -fx-background-color: rgba(255, 255, 255, 0.18);
-}
-.side-bar-btn:hover .label-side-bar{
-    -fx-background-color: rgba(255, 255, 255, 0);
-    -fx-text-fill: White;
-    -fx-font-weight: bold;
-}
-.side-bar-btn:hover .icon-side-bar{
-    -fx-fill: White;
-}
-.side-bar-btn:selected .label-side-bar{
-    -fx-background-color: rgba(255, 255, 255, 0);
-    -fx-text-fill: White;
-    -fx-font-weight: bold;
-}
-.side-bar-btn:selected .icon-side-bar{
-    -fx-fill: White;
-}
-.side-bar-btn:selected{
-    -fx-background-color: rgba(255, 255, 255, 0.18);
-    -fx-font-weight: bold;
-    -fx-text-fill: white;
-}
-.Vbox{
-    -fx-background-color: linear-gradient(to bottom right, #ec6911, #f7c105);
-}
-.Vboxout{
-    -fx-background-color: linear-gradient(to bottom right, #118ec4, #00d498);}
-.Hbox{}
 
+.side-bar-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+}
 
+.side-bar-btn:hover .label-side-bar {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+}
+
+.side-bar-btn:hover .icon-side-bar {
+    -fx-fill: #FFFFFF;
+}
+
+.side-bar-btn:selected {
+    -fx-background-color: rgba(255, 255, 255, 0.2);
+    -fx-font-weight: 700;
+    -fx-text-fill: #FFFFFF;
+}
+
+.side-bar-btn:selected .label-side-bar {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+}
+
+.side-bar-btn:selected .icon-side-bar {
+    -fx-fill: #FFFFFF;
+}
+
+.Vbox {
+    -fx-background-color: linear-gradient(to bottom, #2A8C6E, #22C55E);
+    -fx-padding: 16px;
+}
+
+.Vboxout {
+    -fx-background-color: #F6F7F4;
+}

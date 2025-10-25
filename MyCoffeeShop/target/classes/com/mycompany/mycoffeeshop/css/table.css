@@ -1,16 +1,79 @@
+/* Table Component - Clean & Modern */
+
 .table {
-    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 12, 0, 0, 2);
+    -fx-padding: 16px;
 }
-.label{
-    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
-    -fx-text-fill: #fff;
+
+.label {
+    -fx-background-color: #2A8C6E;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 12px 20px;
+    -fx-background-radius: 12px;
+    -fx-font-size: 16px;
+    -fx-font-weight: 600;
 }
-.br{
-    -fx-background-color: #fff;
+
+.br {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
 }
-.vien{
+
+.vien {
     -fx-background-color: transparent;
-    -fx-border-color: linear-gradient(to bottom right, #ec6911, #f7c105);
-    -fx-border-width: .5px;
-    -fx-background-radius: 25px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1.5px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+}
+
+.vien:focused {
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 2px;
+}
+
+/* Table Status */
+.table-available {
+    -fx-background-color: #22C55E;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: 600;
+}
+
+.table-occupied {
+    -fx-background-color: #F59E0B;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: 600;
+}
+
+.table-reserved {
+    -fx-background-color: #3B82F6;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 8px 16px;
+    -fx-font-weight: 600;
+}
+
+/* Table Card */
+.table-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 12, 0, 0, 2);
+    -fx-cursor: hand;
+}
+
+.table-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 16, 0, 0, 4);
+}
+
+.table-number {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 24px;
+    -fx-font-weight: 700;
 }
