@@ -11,14 +11,14 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mycoffeeshop.Controllers.Pos_tabController">
+<BorderPane prefHeight="600.0" prefWidth="1000.0" stylesheets="@../css/pos_tab.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mycoffeeshop.Controllers.Pos_tabController">
    <right>
-      <VBox prefWidth="350.0" spacing="10.0" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 0 1;">
+      <VBox prefWidth="350.0" spacing="10.0" styleClass="cart-panel" stylesheets="@../css/pos_tab.css">
          <padding>
             <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
          </padding>
          <children>
-            <Label text="Hóa đơn">
+            <Label styleClass="cart-title" text="Hóa đơn">
                <font>
                   <Font name="System Bold" size="20.0" />
                </font>
@@ -40,13 +40,13 @@
                   </HBox>
                   <HBox alignment="CENTER_LEFT">
                      <children>
-                        <Label style="-fx-font-weight: bold;" text="Tổng cộng" />
-                        <Label fx:id="totalLabel" alignment="CENTER_RIGHT" style="-fx-font-weight: bold;" text="0 đ" HBox.hgrow="ALWAYS" />
+                        <Label styleClass="cart-total" text="Tổng cộng" />
+                        <Label fx:id="totalLabel" alignment="CENTER_RIGHT" styleClass="cart-total" text="0 đ" HBox.hgrow="ALWAYS" />
                      </children>
                   </HBox>
                </children>
             </VBox>
-            <Button fx:id="placeOrderButton" mnemonicParsing="false" prefHeight="45.0" prefWidth="Infinity" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-size: 16px;" text="Thanh Toán" />
+            <Button fx:id="placeOrderButton" mnemonicParsing="false" prefHeight="45.0" prefWidth="Infinity" styleClass="proceed-button" stylesheets="@../css/pos_tab.css" text="Thanh Toán" />
          </children>
       </VBox>
    </right>
