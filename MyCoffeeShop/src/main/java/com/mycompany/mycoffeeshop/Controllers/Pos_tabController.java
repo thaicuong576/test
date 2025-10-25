@@ -73,6 +73,7 @@ public class Pos_tabController implements Initializable {
                 String categoryName = rs.getString("name");
                 Button categoryBtn = new Button(categoryName);
                 categoryBtn.setOnAction(e -> loadProducts(categoryName));
+                categoryBtn.getStyleClass().add("category-button");
                 categoryBox.getChildren().add(categoryBtn);
             }
         } catch (SQLException e) {
