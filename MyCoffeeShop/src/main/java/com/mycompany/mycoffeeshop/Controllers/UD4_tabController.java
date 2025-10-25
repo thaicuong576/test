@@ -362,6 +362,7 @@ public class UD4_tabController implements Initializable {
     private void loadCategories() {
         categoryBox.getChildren().clear();
         Button allBtn = new Button("Tất cả");
+        allBtn.getStyleClass().add("category-button");
         allBtn.setOnAction(e -> loadProducts("All"));
         categoryBox.getChildren().add(allBtn);
 
@@ -373,6 +374,7 @@ public class UD4_tabController implements Initializable {
             while (rs.next()) {
                 String categoryName = rs.getString("name");
                 Button categoryBtn = new Button(categoryName);
+                categoryBtn.getStyleClass().add("category-button");
                 categoryBtn.setOnAction(e -> loadProducts(categoryName));
                 categoryBox.getChildren().add(categoryBtn);
             }
