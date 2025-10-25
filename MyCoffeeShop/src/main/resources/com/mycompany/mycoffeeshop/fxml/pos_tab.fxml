@@ -53,7 +53,7 @@
    <center>
       <VBox BorderPane.alignment="CENTER">
          <children>
-            <HBox fx:id="categoryBox" alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+            <HBox fx:id="categoryBox" alignment="CENTER_LEFT" spacing="10.0" styleClass="category-rail" stylesheets="@../css/pos_tab.css">
                <padding>
                   <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
                </padding>
