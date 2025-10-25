@@ -1,0 +1,4 @@
+--patch-module
+com.mycompany.mycoffeeshop=_
+--add-reads
+com.mycompany.mycoffeeshop=ALL-UNNAMED

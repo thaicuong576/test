@@ -1,0 +1,14 @@
+.label{
+    -fx-background-color: linear-gradient(to bottom right, #df1a1a,#f2aa02);
+    -fx-background-radius: 20px;
+    -fx-text-fill: #fff;}
+.labelbox{
+    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
+    -fx-background-radius: 15;
+}
+.Hbox{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+    -fx-border-width: .5px;
+    -fx-background-radius: 25px;
+}

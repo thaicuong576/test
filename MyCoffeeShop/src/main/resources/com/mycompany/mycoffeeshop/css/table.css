@@ -1,0 +1,16 @@
+.table {
+    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
+}
+.label{
+    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
+    -fx-text-fill: #fff;
+}
+.br{
+    -fx-background-color: #fff;
+}
+.vien{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+    -fx-border-width: .5px;
+    -fx-background-radius: 25px;
+}

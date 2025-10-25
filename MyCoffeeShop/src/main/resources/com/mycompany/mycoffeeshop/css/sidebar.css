@@ -1,0 +1,49 @@
+.side-bar-btn{
+    -fx-background-color: #000000;
+    -fx-text-fill: #fff;
+    -fx-font-weight: bold;
+
+}
+.label-side-bar{
+    -fx-text-fill: #fff;
+    -fx-font-weight: bold;
+    -fx-font-size: 18;
+
+}
+.icon-side-bar{
+    -fx-fill: #fff;
+    -fx-font-weight: bold;
+
+}
+.side-bar-btn:hover{
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+}
+.side-bar-btn:hover .label-side-bar{
+    -fx-background-color: rgba(255, 255, 255, 0);
+    -fx-text-fill: White;
+    -fx-font-weight: bold;
+}
+.side-bar-btn:hover .icon-side-bar{
+    -fx-fill: White;
+}
+.side-bar-btn:selected .label-side-bar{
+    -fx-background-color: rgba(255, 255, 255, 0);
+    -fx-text-fill: White;
+    -fx-font-weight: bold;
+}
+.side-bar-btn:selected .icon-side-bar{
+    -fx-fill: White;
+}
+.side-bar-btn:selected{
+    -fx-background-color: rgba(255, 255, 255, 0.18);
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+.Vbox{
+    -fx-background-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+}
+.Vboxout{
+    -fx-background-color: linear-gradient(to bottom right, #118ec4, #00d498);}
+.Hbox{}
+
+

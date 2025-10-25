@@ -1,0 +1,17 @@
+.whiteboard{
+    -fx-background-color: #EFF2F6;
+}
+.card{
+    -fx-background-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+    -fx-background-radius: 15;
+}
+.card2{
+    -fx-background-color: linear-gradient(to bottom right, #f7c105, #60E10AFF);
+    -fx-background-radius: 15;
+}
+.card3{
+    -fx-background-color: linear-gradient(to bottom right, #60E10AFF, #0FDE8DFF);
+    -fx-background-radius: 15;}
+.box{
+    -fx-background-color: linear-gradient(to bottom right, #2673d2, #0a9caf);
+    -fx-background-radius: 15;}

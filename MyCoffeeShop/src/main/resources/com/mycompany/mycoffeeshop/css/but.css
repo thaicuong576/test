@@ -1,0 +1,49 @@
+.button1 {
+    -fx-font-size: 12px;
+    -fx-border-color: #769293;
+    -fx-background-color:  #769293 ;
+    -fx-padding: 12px 45px ;
+    -fx-font-weight: bold;
+    letter-spacing:1px ;
+    text-transform: uppercase;
+    transition: transform 80ms ease-in;}
+.button1:focused{ outline: none; }
+.button1.ghost{-fx-background-color: transparent;
+    -fx-border-color: #FFFFFF }
+.root {
+    -fx-background-color:
+            #dfa290;
+}
+.label-logo {
+    -fx-font-weight: bold;
+    letter-spacing:5px;
+    -fx-font-size: 30px;
+    -fx-text-fill: #f8d749 ;
+    -fx-background-radius: 40px;
+    -fx-background-color: #BC244a;
+}
+.Vbox{
+    -fx-text-fill: #fff000;
+}
+/* style.css */
+
+/* style.css */
+
+.selected-tab {
+    -fx-background-color: #4CAF50; /* Màu nền khi chọn */
+    -fx-text-fill: white; /* Màu chữ khi chọn */
+}
+
+.unselected-tab {
+    -fx-background-color: #f1f1f1; /* Màu nền khi không chọn */
+    -fx-text-fill: black; /* Màu chữ khi không chọn */
+}
+
+.selected-tab:hover {
+    -fx-background-color: #45a049; /* Màu nền khi di chuột vào khi chọn */
+}
+
+.unselected-tab:hover {
+    -fx-background-color: #ddd; /* Màu nền khi di chuột vào khi không chọn */
+}
+

@@ -1,0 +1,25 @@
+
+
+.label{
+    -fx-background-color: linear-gradient(to bottom right, #df1a1a,#f2aa02);
+    -fx-background-radius: 20px;
+    -fx-text-fill: #fff;
+}
+.shadow{
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5,0,0,0);
+}
+.btn{
+    -fx-background-color: linear-gradient(to bottom right, #0d6dd4, #0d6dd4);
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+}
+.btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #0fb565, #399a8f);
+}
+.btnre{
+    -fx-background-color:#abc70c;
+    -fx-background-radius: 20px;
+    -fx-text-fill: #fff;}
+.table {
+    -fx-background-color: linear-gradient(to bottom right, #1ac9af, #1271d7);
+}

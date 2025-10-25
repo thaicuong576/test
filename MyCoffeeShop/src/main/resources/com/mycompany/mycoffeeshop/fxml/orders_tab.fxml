@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+<?import java.net.URL?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mycoffeeshop.Controllers.Orders_tabController">
+    <children>
+        <Label layoutX="90.0" layoutY="74.0" text="Danh sách đơn hàng">
+            <font>
+                <Font size="29.0" />
+            </font>
+        </Label>
+        <Button fx:id="addBtn" layoutX="90.0" layoutY="155.0" mnemonicParsing="false" text="Tạo đơn" />
+        <TableView fx:id="tableView" layoutX="90.0" layoutY="231.0" prefHeight="314.0" prefWidth="720.0">
+            <columns>
+                <TableColumn fx:id="idCol" prefWidth="75.0" text="ID" />
+                <TableColumn fx:id="productsCol" prefWidth="200.0" text="Sản phẩm" /> 
+                <TableColumn fx:id="dateTimeCol" prefWidth="150.0" text="Ngày đặt" />
+                <TableColumn fx:id="totalPriceCol" prefWidth="100.0" text="Tổng tiền" />
+                <TableColumn fx:id="actionCol" prefWidth="60.0" text="Hành động" />
+            </columns>
+        </TableView>
+    </children>
+    <stylesheets>
+        <URL value="@../css/orders_tab.css" />
+    </stylesheets>
+</AnchorPane>

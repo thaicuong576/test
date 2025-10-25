@@ -1,0 +1,53 @@
+.gradient{
+    -fx-background-color: linear-gradient(to bottom right, #6605f7, #05bbf7);
+}
+
+.white-form{
+    -fx-background-color: #fff;
+}
+
+.head-label{
+    -fx-border-color: #ec8000;
+    -fx-border-width: 0 0 0 5px;
+    -fx-padding: 0 0 0 5px;
+}
+
+.login-btn{
+    -fx-background-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+.login-btn:hover{
+    -fx-background-color: linear-gradient(to bottom right, #0fb565, #399a8f);
+}
+
+.textfield{
+    -fx-background-color: transparent;
+    -fx-border-color: linear-gradient(to bottom right, #ec6911, #f7c105);
+    -fx-border-width: .5px;
+    -fx-background-radius: 25px;
+}
+.textfield:focused{
+    -fx-border-width: 1px;
+    -fx-background-radius: 25px;
+}
+
+.create-btn{
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+    -fx-text-fill: #894343;
+    -fx-border-color: #894343;
+    -fx-border-width: 1px;
+}
+.create-btn:hover{
+    -fx-background-color: #fff;
+    -fx-text-fill: #000;
+}
+.login-btnwrong{
+    -fx-background-color: linear-gradient(to bottom right, #0bd7a7, #0bd7a7);
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;}
