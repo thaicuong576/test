@@ -416,8 +416,7 @@ public class UD4_tabController implements Initializable {
         VBox card = new VBox(8);
         card.setPrefWidth(140);
         card.setAlignment(Pos.CENTER);
-        card.setStyle("-fx-border-color: #e0e0e0; -fx-border-radius: 5; " +
-                      "-fx-background-color: white; -fx-background-radius: 5; -fx-padding: 10;");
+        card.getStyleClass().add("menu-card");
         card.setCursor(Cursor.HAND);
 
         ImageView imageView = new ImageView();
@@ -432,16 +431,16 @@ public class UD4_tabController implements Initializable {
         }
 
         Label nameLabel = new Label(name);
-        nameLabel.setFont(Font.font("System", FontWeight.BOLD, 13));
+        nameLabel.getStyleClass().add("menu-item-name");
         nameLabel.setWrapText(true);
         nameLabel.setMaxWidth(120);
         nameLabel.setAlignment(Pos.CENTER);
         
         Label priceLabel = new Label(currencyFormat.format(price) + " đ");
-        priceLabel.setFont(Font.font("System", 12));
+        priceLabel.getStyleClass().add("menu-item-price");
         
         Button addButton = new Button("+ Thêm");
-        addButton.setStyle("-fx-background-color: #007bff; -fx-text-fill: white;");
+        addButton.getStyleClass().add("btn");
         addButton.setOnAction(e -> addProductToOrder(id, name, price));
         
         card.getChildren().addAll(imageView, nameLabel, priceLabel, addButton);
