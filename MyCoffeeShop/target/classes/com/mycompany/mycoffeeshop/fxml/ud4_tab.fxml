@@ -13,27 +13,27 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-<BorderPane prefHeight="700.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mycoffeeshop.Controllers.UD4_tabController">
+<BorderPane prefHeight="700.0" prefWidth="1000.0" stylesheets="@../css/pos_tab.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.mycoffeeshop.Controllers.UD4_tabController">
    <top>
-      <VBox spacing="10.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+      <VBox spacing="10.0" styleClass="pos-header" stylesheets="@../css/pos_tab.css">
          <padding>
             <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
          </padding>
          <children>
-            <Label text="POS &amp; Thanh Toán">
+            <Label styleClass="page-title" text="POS &amp; Thanh Toán">
                <font>
                   <Font name="System Bold" size="18.0" />
                </font>
             </Label>
             <HBox spacing="10.0" alignment="CENTER_LEFT">
                <children>
-                  <Label text="Bàn đang chọn:" textFill="#555555">
+                  <Label styleClass="section-label" text="Bàn đang chọn:">
                      <font>
                         <Font name="System Bold" size="13.0" />
                      </font>
                   </Label>
-                  <ComboBox fx:id="tableComboBox" promptText="Chọn bàn..." prefWidth="150.0" />
-                  <Label fx:id="selectedTableLabel" text="(Chưa chọn)" textFill="#ff9800" style="-fx-font-style: italic;">
+                  <ComboBox fx:id="tableComboBox" styleClass="form-select" promptText="Chọn bàn..." prefWidth="150.0" />
+                  <Label fx:id="selectedTableLabel" styleClass="selected-table-label" text="(Chưa chọn)">
                      <font>
                         <Font size="12.0" />
                      </font>
@@ -45,17 +45,17 @@
    </top>
    
    <left>
-      <VBox prefWidth="250.0" spacing="10.0" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-border-width: 0 1 0 0;">
+      <VBox prefWidth="250.0" spacing="10.0" styleClass="tables-sidebar" stylesheets="@../css/pos_tab.css">
          <padding>
             <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
          </padding>
          <children>
-            <Label text="Danh sách bàn trống">
+            <Label styleClass="sidebar-title" text="Danh sách bàn trống">
                <font>
                   <Font name="System Bold" size="14.0" />
                </font>
             </Label>
-            <Label text="(Click để chọn nhanh)" textFill="#888888">
+            <Label styleClass="sidebar-subtitle" text="(Click để chọn nhanh)">
                <font>
                   <Font size="11.0" />
                </font>
@@ -76,7 +76,7 @@
    <center>
       <VBox BorderPane.alignment="CENTER">
          <children>
-            <HBox fx:id="categoryBox" alignment="CENTER_LEFT" spacing="10.0" style="-fx-background-color: #f8f9fa; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 1 0;">
+            <HBox fx:id="categoryBox" alignment="CENTER_LEFT" spacing="10.0" styleClass="category-rail" stylesheets="@../css/pos_tab.css">
                <padding>
                   <Insets bottom="10.0" left="15.0" right="15.0" top="10.0" />
                </padding>
@@ -95,12 +95,12 @@
    </center>
    
    <right>
-      <VBox prefWidth="350.0" spacing="10.0" style="-fx-background-color: #ffffff; -fx-border-color: #e0e0e0; -fx-border-width: 0 0 0 1;">
+      <VBox prefWidth="350.0" spacing="10.0" styleClass="cart-panel" stylesheets="@../css/pos_tab.css">
          <padding>
             <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
          </padding>
          <children>
-            <Label text="Chi tiết Order">
+            <Label styleClass="cart-title" text="Chi tiết Order">
                <font>
                   <Font name="System Bold" size="16.0" />
                </font>
@@ -108,13 +108,13 @@
             
             <ListView fx:id="orderListView" prefHeight="250.0" VBox.vgrow="ALWAYS" />
             
-            <VBox spacing="8.0" style="-fx-background-color: #f8f9fa; -fx-padding: 10; -fx-background-radius: 5;">
+            <VBox spacing="8.0" styleClass="order-summary" stylesheets="@../css/pos_tab.css">
                <children>
                   <!-- Tạm tính -->
                   <HBox alignment="CENTER_LEFT">
                      <children>
                         <Label text="Tạm tính:" />
-                        <Label fx:id="subtotalLabel" alignment="CENTER_RIGHT" text="0 đ" HBox.hgrow="ALWAYS">
+                        <Label fx:id="subtotalLabel" alignment="CENTER_RIGHT" styleClass="summary-value" text="0 đ" HBox.hgrow="ALWAYS">
                            <font>
                               <Font name="System Bold" size="13.0" />
                            </font>
@@ -128,14 +128,14 @@
                         <Label text="Chiết khấu:" />
                         <HBox spacing="5.0">
                            <children>
-                              <ComboBox fx:id="discountTypeCombo" prefWidth="100.0" />
-                              <TextField fx:id="discountValueField" promptText="0" prefWidth="100.0" HBox.hgrow="ALWAYS" />
+                              <ComboBox fx:id="discountTypeCombo" styleClass="form-select" prefWidth="100.0" />
+                              <TextField fx:id="discountValueField" styleClass="form-input" promptText="0" prefWidth="100.0" HBox.hgrow="ALWAYS" />
                            </children>
                         </HBox>
                         <HBox alignment="CENTER_LEFT">
                            <children>
                               <Label text="Giảm:" />
-                              <Label fx:id="discountLabel" alignment="CENTER_RIGHT" text="0 đ" textFill="#dc3545" HBox.hgrow="ALWAYS">
+                              <Label fx:id="discountLabel" alignment="CENTER_RIGHT" styleClass="discount-value" text="0 đ" HBox.hgrow="ALWAYS">
                                  <font>
                                     <Font name="System Bold" size="12.0" />
                                  </font>
@@ -149,11 +149,11 @@
                   <VBox spacing="5.0">
                      <children>
                         <Label text="VAT (%):" />
-                        <TextField fx:id="vatPercentField" promptText="0" />
+                        <TextField fx:id="vatPercentField" styleClass="form-input" promptText="0" />
                         <HBox alignment="CENTER_LEFT">
                            <children>
                               <Label text="VAT:" />
-                              <Label fx:id="vatLabel" alignment="CENTER_RIGHT" text="0 đ" HBox.hgrow="ALWAYS">
+                              <Label fx:id="vatLabel" alignment="CENTER_RIGHT" styleClass="summary-value" text="0 đ" HBox.hgrow="ALWAYS">
                                  <font>
                                     <Font name="System Bold" size="12.0" />
                                  </font>
@@ -164,14 +164,14 @@
                   </VBox>
                   
                   <!-- Tổng cộng -->
-                  <HBox alignment="CENTER_LEFT" style="-fx-background-color: #007bff; -fx-padding: 8; -fx-background-radius: 3;">
+                  <HBox alignment="CENTER_LEFT" styleClass="total-box" stylesheets="@../css/pos_tab.css">
                      <children>
-                        <Label text="TỔNG CỘNG:" textFill="WHITE">
+                        <Label styleClass="total-label" text="TỔNG CỘNG:">
                            <font>
                               <Font name="System Bold" size="14.0" />
                            </font>
                         </Label>
-                        <Label fx:id="totalLabel" alignment="CENTER_RIGHT" text="0 đ" textFill="WHITE" HBox.hgrow="ALWAYS">
+                        <Label fx:id="totalLabel" alignment="CENTER_RIGHT" styleClass="total-value" text="0 đ" HBox.hgrow="ALWAYS">
                            <font>
                               <Font name="System Bold" size="16.0" />
                            </font>
@@ -183,7 +183,7 @@
                   <VBox spacing="5.0">
                      <children>
                         <Label text="Tiền khách đưa:" />
-                        <TextField fx:id="cashGivenField" promptText="0" />
+                        <TextField fx:id="cashGivenField" styleClass="form-input" promptText="0" />
                      </children>
                   </VBox>
                   
@@ -191,7 +191,7 @@
                   <HBox alignment="CENTER_LEFT">
                      <children>
                         <Label text="Tiền thừa:" />
-                        <Label fx:id="changeLabel" alignment="CENTER_RIGHT" text="0 đ" textFill="#28a745" HBox.hgrow="ALWAYS">
+                        <Label fx:id="changeLabel" alignment="CENTER_RIGHT" styleClass="change-value" text="0 đ" HBox.hgrow="ALWAYS">
                            <font>
                               <Font name="System Bold" size="14.0" />
                            </font>
@@ -201,9 +201,9 @@
                </children>
             </VBox>
             
-            <Button fx:id="payButton" mnemonicParsing="false" prefHeight="45.0" prefWidth="Infinity" style="-fx-background-color: #28a745; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;" text="THANH TOÁN" />
+            <Button fx:id="payButton" mnemonicParsing="false" prefHeight="45.0" prefWidth="Infinity" styleClass="pay-button" stylesheets="@../css/pos_tab.css" text="THANH TOÁN" />
             
-            <Button fx:id="printButton" mnemonicParsing="false" prefHeight="40.0" prefWidth="Infinity" style="-fx-background-color: #ffc107; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;" text="IN HÓA ĐƠN" disable="true" />
+            <Button fx:id="printButton" mnemonicParsing="false" prefHeight="40.0" prefWidth="Infinity" styleClass="print-button" stylesheets="@../css/pos_tab.css" text="IN HÓA ĐƠN" disable="true" />
          </children>
       </VBox>
    </right>

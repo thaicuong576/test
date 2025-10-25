@@ -4,11 +4,116 @@
     -fx-background-color: #F6F7F4;
 }
 
+/* Header Section */
+.pos-header {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 0 0 1.5 0;
+}
+
+.page-title {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+}
+
+.section-label {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.selected-table-label {
+    -fx-text-fill: #F59E0B;
+    -fx-font-style: italic;
+}
+
+/* Form Elements */
+.form-select {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 12px;
+}
+
+.form-select:focused {
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 2px;
+}
+
+.form-input {
+    -fx-background-color: #F6F7F4;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 12px;
+    -fx-font-size: 13px;
+}
+
+.form-input:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #2A8C6E;
+    -fx-border-width: 2px;
+}
+
+/* Tables Sidebar */
+.tables-sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 0 1.5 0 0;
+}
+
+.sidebar-title {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.sidebar-subtitle {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 11px;
+}
+
+/* Table Cards */
+.table-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 12px;
+    -fx-padding: 12px;
+    -fx-cursor: hand;
+}
+
+.table-card:hover {
+    -fx-border-color: #2A8C6E;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+.table-card-available {
+    -fx-background-color: #22C55E;
+    -fx-border-color: #16A34A;
+}
+
+.table-card-occupied {
+    -fx-background-color: #F59E0B;
+    -fx-border-color: #D97706;
+}
+
+.table-number {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+}
+
 /* Category Rail */
 .category-rail {
     -fx-background-color: #FFFFFF;
     -fx-border-color: #E5E7EB;
-    -fx-border-width: 0 0 1 0;
+    -fx-border-width: 0 0 1.5 0;
     -fx-padding: 10px 15px;
 }
 
@@ -77,17 +182,94 @@
 
 .cart-title {
     -fx-text-fill: #1F2937;
-    -fx-font-size: 20px;
-    -fx-font-weight: 700;
-}
-
-.cart-total {
-    -fx-text-fill: #1F2937;
     -fx-font-size: 16px;
     -fx-font-weight: 700;
 }
 
-/* Proceed Button */
+/* Order Summary */
+.order-summary {
+    -fx-background-color: #F6F7F4;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px;
+}
+
+.summary-value {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+}
+
+.discount-value {
+    -fx-text-fill: #EF4444;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+}
+
+.change-value {
+    -fx-text-fill: #22C55E;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+/* Total Box */
+.total-box {
+    -fx-background-color: #2A8C6E;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px;
+}
+
+.total-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+}
+
+.total-value {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+}
+
+/* Action Buttons */
+.pay-button {
+    -fx-background-color: #F7C04A;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 16px;
+    -fx-font-weight: 700;
+    -fx-padding: 16px 32px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+
+.pay-button:hover {
+    -fx-background-color: #E5AD3A;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 12, 0, 0, 4);
+}
+
+.pay-button:pressed {
+    -fx-background-color: #D49A2A;
+}
+
+.print-button {
+    -fx-background-color: #F7C04A;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-padding: 12px 24px;
+    -fx-cursor: hand;
+}
+
+.print-button:hover {
+    -fx-background-color: #E5AD3A;
+}
+
+.print-button:disabled {
+    -fx-opacity: 0.5;
+}
+
+/* Proceed Button (for backward compatibility) */
 .proceed-button {
     -fx-background-color: #F7C04A;
     -fx-background-radius: 12px;
