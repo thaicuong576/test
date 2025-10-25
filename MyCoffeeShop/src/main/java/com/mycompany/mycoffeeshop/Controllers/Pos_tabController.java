@@ -114,7 +114,7 @@ public class Pos_tabController implements Initializable {
         VBox card = new VBox(10);
         card.setPrefWidth(150);
         card.setAlignment(Pos.CENTER);
-        card.setStyle("-fx-border-color: #e0e0e0; -fx-border-radius: 5; -fx-padding: 10;");
+        card.getStyleClass().add("menu-card");
         card.setCursor(Cursor.HAND);
 
         ImageView imageView = new ImageView();
@@ -129,10 +129,12 @@ public class Pos_tabController implements Initializable {
         }
 
         Label nameLabel = new Label(name);
-        nameLabel.setFont(Font.font("System", FontWeight.BOLD, 14));
+        nameLabel.getStyleClass().add("menu-item-name");
         Label priceLabel = new Label(String.format("%,.0f đ", price));
+        priceLabel.getStyleClass().add("menu-item-price");
         
         Button addButton = new Button("Thêm");
+        addButton.getStyleClass().add("btn");
         addButton.setOnAction(e -> addToCart(id, name, price));
         
         card.getChildren().addAll(imageView, nameLabel, priceLabel, addButton);
