@@ -131,14 +131,12 @@ public class UD4_tabController implements Initializable {
         card.setPrefHeight(100);
         card.setAlignment(Pos.CENTER);
         
-        // Style mặc định
-        String defaultStyle = "-fx-border-color: #28a745; -fx-border-width: 2; -fx-border-radius: 8; " +
-                      "-fx-background-color: #d4edda; -fx-background-radius: 8; -fx-padding: 10;";
-        card.setStyle(defaultStyle);
+        // Apply CSS class instead of inline style
+        card.getStyleClass().addAll("table-card", "table-card-available");
         card.setCursor(Cursor.HAND);
 
         Label numberLabel = new Label(tableNumber);
-        numberLabel.setFont(Font.font("System", FontWeight.BOLD, 16));
+        numberLabel.getStyleClass().add("table-number");
         
         Label capacityLabel = new Label("Sức chứa: " + capacity);
         capacityLabel.setFont(Font.font("System", 12));
