@@ -60,6 +60,7 @@ public class Pos_tabController implements Initializable {
     private void loadCategories() {
         categoryBox.getChildren().clear();
         Button allBtn = new Button("Tất cả");
+        allBtn.getStyleClass().add("category-button");
         allBtn.setOnAction(e -> loadProducts("All"));
         categoryBox.getChildren().add(allBtn);
 
