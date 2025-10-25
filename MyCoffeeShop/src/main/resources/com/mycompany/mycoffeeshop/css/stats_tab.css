@@ -1,7 +1,136 @@
-/*
- * Empty Stylesheet file.
- */
+/* Stats Tab - Analytics Dashboard */
 
 .mainFxmlClass {
+    -fx-background-color: #F6F7F4;
+}
 
+/* Dashboard Grid */
+.stats-grid {
+    -fx-background-color: transparent;
+    -fx-padding: 24px;
+}
+
+/* KPI Cards */
+.kpi-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 24px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 16, 0, 0, 4);
+}
+
+.kpi-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.12), 20, 0, 0, 6);
+}
+
+.kpi-icon {
+    -fx-background-color: rgba(42, 140, 110, 0.1);
+    -fx-background-radius: 12px;
+    -fx-padding: 12px;
+    -fx-fill: #2A8C6E;
+}
+
+.kpi-value {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 32px;
+    -fx-font-weight: 700;
+}
+
+.kpi-label {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+}
+
+.kpi-change-positive {
+    -fx-text-fill: #22C55E;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}
+
+.kpi-change-negative {
+    -fx-text-fill: #EF4444;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+}
+
+/* Chart Card */
+.chart-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 16px;
+    -fx-padding: 24px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 12, 0, 0, 2);
+}
+
+.chart-header {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+}
+
+.chart-subtitle {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+}
+
+/* Popular Items List */
+.popular-item {
+    -fx-background-color: #F6F7F4;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 16px;
+}
+
+.popular-item:hover {
+    -fx-background-color: #E5E7EB;
+}
+
+.item-rank {
+    -fx-background-color: #2A8C6E;
+    -fx-background-radius: 8px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-padding: 4px 8px;
+}
+
+.item-name {
+    -fx-text-fill: #1F2937;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+}
+
+.item-sales {
+    -fx-text-fill: #6B7280;
+    -fx-font-size: 13px;
+    -fx-font-weight: 500;
+}
+
+/* Date Range Selector */
+.date-selector {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.date-selector:hover {
+    -fx-border-color: #2A8C6E;
+}
+
+/* Export Button */
+.export-button {
+    -fx-background-color: #2A8C6E;
+    -fx-background-radius: 12px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.export-button:hover {
+    -fx-background-color: #22744F;
 }
